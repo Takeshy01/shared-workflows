@@ -1,0 +1,15 @@
+name: Java Build Reusable
+
+on:
+  workflow_call:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Hola Mundo
+        run: |
+          echo "Mi primer workflow reutilizable"
