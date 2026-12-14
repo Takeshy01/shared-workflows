@@ -1,0 +1,38 @@
+# Release Notes
+
+## Release Information
+
+| Item | Value |
+|--------|--------|
+| Release ID | |
+| Version | |
+| Release Date | |
+| Approved By | |
+
+## Summary
+
+Describe the purpose of the release.
+
+## Changes Included
+
+- Change 1
+- Change 2
+- Change 3
+
+## Validation Performed
+
+- Unit Testing
+- Integration Testing
+- Deployment Validation
+
+## Rollback Plan
+
+Reference rollback document.
+
+## Known Risks
+
+List any known risks.
+
+## Approval
+
+CAB Approved
